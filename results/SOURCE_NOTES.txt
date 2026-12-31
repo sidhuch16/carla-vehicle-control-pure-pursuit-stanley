@@ -1,0 +1,3 @@
+﻿Stanley raw CSVs were copied from the experiment attachments supplied in chat and are under raw/stanley/.
+Pure Pursuit 25 km/h sweep: raw logs, metrics and reference routes are included at the results/ top level.
+Pure Pursuit 20 and 30 km/h summary values were transcribed from the project handoff; raw logs were not supplied.

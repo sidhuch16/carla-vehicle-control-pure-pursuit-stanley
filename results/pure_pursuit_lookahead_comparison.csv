@@ -1,0 +1,4 @@
+lookahead_m,n_runs,common_distance_window_m,mean_cte_mae_cm,stdev_cte_mae_cm,completed_runs,collision_runs,route_id
+5.0,1,50,7.39845044992876,,1,0,d5556c3d5154
+6.0,1,50,8.278336604903654,,1,0,d5556c3d5154
+7.0,1,50,8.818124116497602,,1,0,d5556c3d5154

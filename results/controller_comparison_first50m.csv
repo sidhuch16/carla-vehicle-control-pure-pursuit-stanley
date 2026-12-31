@@ -1,0 +1,7 @@
+speed_kmh,controller,configuration,cte_mae_first50_cm,source
+20,Pure Pursuit,lookahead 5 m,5.96,project handoff summary
+20,Stanley,gain 0.5,2.845,uploaded Stanley metrics CSV
+25,Pure Pursuit,lookahead 5 m,7.4,project handoff summary
+25,Stanley,gain 1.0,2.926,uploaded Stanley metrics CSV
+30,Pure Pursuit,lookahead 5 m,8.81,project handoff summary
+30,Stanley,gain 2.0,2.175,uploaded Stanley metrics CSV

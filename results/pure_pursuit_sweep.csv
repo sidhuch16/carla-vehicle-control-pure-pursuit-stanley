@@ -1,0 +1,10 @@
+speed_kmh,lookahead_m,cte_mae_cm,cte_rmse_cm,max_abs_cte_cm,heading_mae_deg,steering_total_variation,cte_mae_first50_cm,data_source
+20,5,5.45,6.63,14.5,1.178,0.35,5.96,project handoff summary
+20,6,6.72,8.27,19.86,1.243,0.276,,project handoff summary
+20,7,7.98,9.94,25.1,1.318,0.247,,project handoff summary
+25,5,5.401,7.219,16.152,0.877,0.410,7.398,uploaded metrics CSV and raw log
+25,6,6.737,9.059,21.692,0.940,0.325,8.278,uploaded metrics CSV and raw log
+25,7,7.978,10.771,27.729,1.012,0.287,8.818,uploaded metrics CSV and raw log
+30,5,5.41,7.77,17.34,0.674,0.474,8.81,project handoff summary
+30,6,6.85,10.0,24.39,0.719,0.365,,project handoff summary
+30,7,8.39,11.84,30.98,0.81,0.337,,project handoff summary
